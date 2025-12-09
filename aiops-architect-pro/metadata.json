@@ -1,0 +1,7 @@
+{
+  "name": "AIOps Architect PRO",
+  "description": "Next-generation AIOps dashboard with integrated Gemini AI assistant for real-time infrastructure monitoring, reasoning, and auto-remediation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
